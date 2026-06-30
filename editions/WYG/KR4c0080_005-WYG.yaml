@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR4c0080/WYG/v1/juan/5
+seq: 5
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 唐劉蛻集
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-09-11 08:37:57.211471'
+  source:
+    repository: kanripo
+    path: KR4c0080/KR4c0080_005.txt
+hash: sha256:64836c2088c7513eefa401e0c1c444392d94dde8f22402daf525efac9470f151

@@ -1,0 +1,20 @@
+canonical_identifier: bkk:krp/KR4c0080/WYG/v1/juan/0
+seq: 0
+front:
+  text: 欽定四庫全書集部二
+  hash: sha256:12d8190cadcf5eac3a9a3b81ae053c873dee29480bf15c1526bdc2f7417fab40
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR4c0080_WYG_000-1a, image: WYG1082/WYG1082-0619a.png}
+body:
+  text: 文泉子集别集類一唐提要臣等謹案
+  hash: sha256:c23c2f9b90758b6ffaab7528dc40befc902a4234351abf2ef29ab52c6ecee58e
+metadata:
+  title: 唐劉蛻集
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-09-11 08:37:57.211471'
+  source:
+    repository: kanripo
+    path: KR4c0080/KR4c0080_000.txt
+hash: sha256:2f049e90b9de380c4dc57dfefb2439e4d4a2c72612ed8d5ec7bdca418eae767d
